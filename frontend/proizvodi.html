@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proizvodi - Školski kutak</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Školski kutak</h1>
+
+        <nav>
+            <a href="index.html">Početna</a>
+            <a href="proizvodi.html">Proizvodi</a>
+            <a href="onama.html">O nama</a>
+            <a href="korpa.html">Moja korpa</a>
+            <a href="prijava.html">Prijava</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="naslov-proizvoda">Naši proizvodi</h2>
+        <p class="opis-proizvoda">
+            Pogledajte našu ponudu školskog pribora.
+        </p>
+
+        <div class="admin-panel" id="adminPanel">
+    <h2>Upravljanje proizvodima</h2>
+
+    <h3>Dodaj novi proizvod</h3>
+
+    <form id="formaNovogProizvoda">
+        <label for="nazivNovog">Naziv proizvoda:</label>
+        <input type="text" id="nazivNovog" required>
+
+        <label for="cenaNovog">Cena (RSD):</label>
+        <input type="number" id="cenaNovog" min="1" required>
+
+        <label for="slikaNovog">Link slike:</label>
+        <input type="url" id="slikaNovog" required>
+
+        <button type="submit">Dodaj proizvod</button>
+    </form>
+</div>
+
+        <div class="proizvodi">
+
+            <div class="proizvod">
+                <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=400" alt="Sveska A4 na linije">
+                <h3>Sveska A4 na linije</h3>
+                <p>250 RSD</p>
+                <label for="kolicina1">Količina:</label>
+                <input type="number" id="kolicina1" min="1" value="1">
+                <button onclick="dodajUKorpu('Sveska A4 na linije', 250, 'https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=400', document.getElementById('kolicina1').value)">Dodaj u korpu</button>
+            </div>
+
+            <div class="proizvod">
+                <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?w=400" alt="Beležnica A5">
+                <h3>Beležnica A5</h3>
+                <p>300 RSD</p>
+                <label for="kolicina2">Količina:</label>
+                <input type="number" id="kolicina2" min="1" value="1">
+                <button onclick="dodajUKorpu('Beležnica A5', 300, 'https://images.unsplash.com/photo-1531058020387-3be344556be6?w=400', document.getElementById('kolicina2').value)">Dodaj u korpu</button>
+            </div>
+
+            <div class="proizvod">
+                <img src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=400" alt="Grafitna olovka HB">
+                <h3>Grafitna olovka HB</h3>
+                <p>50 RSD</p>
+                <label for="kolicina3">Količina:</label>
+                <input type="number" id="kolicina3" min="1" value="1">
+                <button onclick="dodajUKorpu('Grafitna olovka HB', 50, 'https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=400', document.getElementById('kolicina3').value)">Dodaj u korpu</button>
+            </div>
+
+            <div class="proizvod">
+                <img src="https://images.unsplash.com/photo-1585336261022-680e295ce3fe?w=400" alt="Hemijska olovka plava">
+                <h3>Hemijska olovka plava</h3>
+                <p>80 RSD</p>
+                <label for="kolicina4">Količina:</label>
+                <input type="number" id="kolicina4" min="1" value="1">
+                <button onclick="dodajUKorpu('Hemijska olovka plava', 80, 'https://images.unsplash.com/photo-1585336261022-680e295ce3fe?w=400', document.getElementById('kolicina4').value)">Dodaj u korpu</button>
+            </div>
+
+            <div class="proizvod">
+                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400" alt="Set markera u boji">
+                <h3>Set markera u boji</h3>
+                <p>420 RSD</p>
+                <label for="kolicina5">Količina:</label>
+                <input type="number" id="kolicina5" min="1" value="1">
+                <button onclick="dodajUKorpu('Set markera u boji', 420, 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400', document.getElementById('kolicina5').value)">Dodaj u korpu</button>
+            </div>
+
+            <div class="proizvod">
+                <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=400" alt="Plastični lenjir 30 cm">
+                <h3>Plastični lenjir 30 cm</h3>
+                <p>100 RSD</p>
+                <label for="kolicina6">Količina:</label>
+                <input type="number" id="kolicina6" min="1" value="1">
+                <button onclick="dodajUKorpu('Plastični lenjir 30 cm', 100, 'https://images.unsplash.com/photo-1455390582262-044cdead277a?w=400', document.getElementById('kolicina6').value)">Dodaj u korpu</button>
+            </div>
+
+            <div class="proizvod">
+                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400" alt="Drvene bojice 12/1">
+                <h3>Drvene bojice 12/1</h3>
+                <p>350 RSD</p>
+                <label for="kolicina7">Količina:</label>
+                <input type="number" id="kolicina7" min="1" value="1">
+                <button onclick="dodajUKorpu('Drvene bojice 12/1', 350, 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400', document.getElementById('kolicina7').value)">Dodaj u korpu</button>
+            </div>
+
+            <div class="proizvod">
+                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400" alt="Vodene boje 12/1">
+                <h3>Vodene boje 12/1</h3>
+                <p>280 RSD</p>
+                <label for="kolicina8">Količina:</label>
+                <input type="number" id="kolicina8" min="1" value="1">
+                <button onclick="dodajUKorpu('Vodene boje 12/1', 280, 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400', document.getElementById('kolicina8').value)">Dodaj u korpu</button>
+            </div>
+
+            <div class="proizvod">
+                <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400" alt="Pernica sa rajsferšlusom">
+                <h3>Pernica sa rajsferšlusom</h3>
+                <p>650 RSD</p>
+                <label for="kolicina9">Količina:</label>
+                <input type="number" id="kolicina9" min="1" value="1">
+                <button onclick="dodajUKorpu('Pernica sa rajsferšlusom', 650, 'https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400', document.getElementById('kolicina9').value)">Dodaj u korpu</button>
+            </div>
+
+            <div class="proizvod">
+                <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=400" alt="Školski ranac">
+                <h3>Školski ranac</h3>
+                <p>2.500 RSD</p>
+                <label for="kolicina10">Količina:</label>
+                <input type="number" id="kolicina10" min="1" value="1">
+                <button onclick="dodajUKorpu('Školski ranac', 2500, 'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=400', document.getElementById('kolicina10').value)">Dodaj u korpu</button>
+            </div>
+
+            <div class="proizvod">
+                <img src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=400" alt="Gumica za brisanje">
+                <h3>Gumica za brisanje</h3>
+                <p>60 RSD</p>
+                <label for="kolicina11">Količina:</label>
+                <input type="number" id="kolicina11" min="1" value="1">
+                <button onclick="dodajUKorpu('Gumica za brisanje', 60, 'https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=400', document.getElementById('kolicina11').value)">Dodaj u korpu</button>
+            </div>
+
+            <div class="proizvod">
+                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400" alt="Flomasteri 12/1">
+                <h3>Flomasteri 12/1</h3>
+                <p>320 RSD</p>
+                <label for="kolicina12">Količina:</label>
+                <input type="number" id="kolicina12" min="1" value="1">
+                <button onclick="dodajUKorpu('Flomasteri 12/1', 320, 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400', document.getElementById('kolicina12').value)">Dodaj u korpu</button>
+            </div>
+
+            <div class="proizvod">
+                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400" alt="Blok za crtanje A4">
+                <h3>Blok za crtanje A4</h3>
+                <p>180 RSD</p>
+                <label for="kolicina13">Količina:</label>
+                <input type="number" id="kolicina13" min="1" value="1">
+                <button onclick="dodajUKorpu('Blok za crtanje A4', 180, 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400', document.getElementById('kolicina13').value)">Dodaj u korpu</button>
+            </div>
+
+            <div class="proizvod">
+                <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=400" alt="Plastična fascikla">
+                <h3>Plastična fascikla</h3>
+                <p>120 RSD</p>
+                <label for="kolicina14">Količina:</label>
+                <input type="number" id="kolicina14" min="1" value="1">
+                <button onclick="dodajUKorpu('Plastična fascikla', 120, 'https://images.unsplash.com/photo-1455390582262-044cdead277a?w=400', document.getElementById('kolicina14').value)">Dodaj u korpu</button>
+            </div>
+
+            <div class="proizvod">
+                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400" alt="Blok papira u boji">
+                <h3>Blok papira u boji</h3>
+                <p>220 RSD</p>
+                <label for="kolicina15">Količina:</label>
+                <input type="number" id="kolicina15" min="1" value="1">
+                <button onclick="dodajUKorpu('Blok papira u boji', 220, 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400', document.getElementById('kolicina15').value)">Dodaj u korpu</button>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="korpa.js"></script>
+    <script src="administracijaProizvoda.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,350 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f0;
+    color: #333;
+}
+
+header {
+    background-color: #52796f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.naslovna {
+    background-color: #e3ede8;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.naslovna h2 {
+    font-size: 30px;
+}
+
+.dugme {
+    display: inline-block;
+    background-color: #52796f;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.dugme:hover {
+    background-color: #354f52;
+}
+
+.kategorije {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.kategorija {
+    display: inline-block;
+    background-color: white;
+    width: 220px;
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+#onama, #kontakt {
+    background-color: white;
+    padding: 25px;
+    margin: 20px;
+    text-align: center;
+}
+.kategorija img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.naslov-proizvoda {
+    text-align: center;
+    margin-top: 35px;
+    font-size: 28px;
+}
+
+.opis-proizvoda {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.proizvodi {
+    text-align: center;
+    padding: 20px;
+}
+
+.proizvod {
+    display: inline-block;
+    background-color: white;
+    width: 220px;
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    vertical-align: top;
+}
+
+.proizvod img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.proizvod h3 {
+    margin-top: 12px;
+}
+
+.proizvod button {
+    background-color: #52796f;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.proizvod button:hover {
+    background-color: #354f52;
+}
+
+.onama-naslov {
+    background-color: #e3ede8;
+    text-align: center;
+    padding: 35px;
+}
+
+.onama-naslov h2 {
+    font-size: 30px;
+}
+
+.onama-sadrzaj {
+    background-color: white;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    line-height: 1.7;
+}
+
+.onama-sadrzaj h2 {
+    color: #52796f;
+    margin-top: 20px;
+}
+
+.onama-sadrzaj p {
+    font-size: 16px;
+}
+
+.onama-sadrzaj img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin: 15px 0;
+}
+
+.naslov-korpe {
+    text-align: center;
+    margin: 35px 0;
+    font-size: 28px;
+}
+
+.korpa {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.stavka-korpe {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.stavka-korpe img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.podaci-proizvoda {
+    flex: 1;
+}
+
+.cena {
+    font-weight: bold;
+}
+
+.ukloni {
+    background-color: #b94a48;
+    color: white;
+    border: none;
+    padding: 9px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.ukupno {
+    text-align: right;
+    padding: 20px 10px;
+}
+
+.poruci {
+    background-color: #52796f;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.poruci:hover {
+    background-color: #354f52;
+}
+
+.nastavi-kupovinu {
+    text-align: center;
+    margin: 25px;
+}
+
+.nastavi-kupovinu a {
+    color: #52796f;
+}
+
+.prijava {
+    width: 350px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.prijava h2 {
+    text-align: center;
+    color: #354f52;
+    margin-bottom: 10px;
+}
+
+.prijava p {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.prijava form {
+    display: flex;
+    flex-direction: column;
+}
+
+.prijava label {
+    margin-bottom: 7px;
+}
+
+.prijava input {
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.prijava button {
+    padding: 12px;
+    background-color: #52796f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.prijava button:hover {
+    background-color: #354f52;
+}
+
+.registracija-link {
+    margin-top: 20px;
+}
+
+.registracija-link a {
+    color: #52796f;
+}
+
+.admin-panel {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.admin-panel h2,
+.admin-panel h3 {
+    color: #354f52;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.admin-panel form {
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-panel label {
+    margin-bottom: 7px;
+}
+
+.admin-panel input {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.admin-panel button {
+    padding: 12px;
+    background-color: #52796f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.ukloni-proizvod {
+    background-color: #b94a48;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
