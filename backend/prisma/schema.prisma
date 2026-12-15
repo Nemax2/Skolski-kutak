@@ -1,0 +1,66 @@
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Korisnik {
+  id             Int      @id @default(autoincrement())
+  ime            String
+  prezime        String
+  email          String   @unique
+  lozinka        String
+  uloga          String   @default("KORISNIK")
+  datumKreiranja DateTime @default(now())
+
+  porudzbine     Porudzbina[]
+}
+
+model Kategorija {
+  id          Int       @id @default(autoincrement())
+  naziv       String    @unique
+  opis        String?
+
+  proizvodi   Proizvod[]
+}
+
+model Proizvod {
+  id           Int      @id @default(autoincrement())
+  naziv        String
+  opis         String?
+  cena         Float
+  slika        String
+  stanje       Int      @default(0)
+  kategorijaId Int
+
+  kategorija   Kategorija @relation(fields: [kategorijaId], references: [id])
+  stavke       StavkaPorudzbine[]
+}
+
+model Porudzbina {
+  id          Int      @id @default(autoincrement())
+  datum       DateTime @default(now())
+  ukupnaCena  Float
+  status      String   @default("NA_CEKANJU")
+  korisnikId  Int
+
+  korisnik    Korisnik @relation(fields: [korisnikId], references: [id])
+  stavke      StavkaPorudzbine[]
+}
+
+model StavkaPorudzbine {
+  id           Int     @id @default(autoincrement())
+  kolicina     Int
+  cena         Float
+
+  porudzbinaId Int
+  proizvodId   Int
+
+  porudzbina   Porudzbina @relation(fields: [porudzbinaId], references: [id])
+  proizvod     Proizvod   @relation(fields: [proizvodId], references: [id])
+}
+
