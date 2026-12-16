@@ -4,7 +4,7 @@ import bcrypt from "bcryptjs";
 
 async function inicijalizujBazu() {
     try {
-        // KREIRANJE ADMINISTRATORSKOG NALOGA
+        
         const postojeciAdmin = await prisma.korisnik.findUnique({
             where: {
                 email: "admin@skolskikutak.rs"
@@ -27,7 +27,6 @@ async function inicijalizujBazu() {
             console.log("Administratorski nalog je kreiran.");
         }
 
-        // POČETNI PROIZVODI
         const proizvodi = [
             {
                 naziv: "Sveska A4 na linije",
@@ -106,7 +105,6 @@ async function inicijalizujBazu() {
             }
         ];
 
-        // UNOS PROIZVODA U BAZU
         for (const proizvod of proizvodi) {
             const postojeciProizvod = await prisma.proizvod.findFirst({
                 where: {
