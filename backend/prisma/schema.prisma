@@ -20,24 +20,14 @@ model Korisnik {
   porudzbine     Porudzbina[]
 }
 
-model Kategorija {
-  id          Int       @id @default(autoincrement())
-  naziv       String    @unique
-  opis        String?
-
-  proizvodi   Proizvod[]
-}
-
 model Proizvod {
   id           Int      @id @default(autoincrement())
   naziv        String
   opis         String?
   cena         Float
   slika        String
-  stanje       Int      @default(0)
-  kategorijaId Int
+  stanje       Int      @default(100)
 
-  kategorija   Kategorija @relation(fields: [kategorijaId], references: [id])
   stavke       StavkaPorudzbine[]
 }
 
@@ -63,4 +53,5 @@ model StavkaPorudzbine {
   porudzbina   Porudzbina @relation(fields: [porudzbinaId], references: [id])
   proizvod     Proizvod   @relation(fields: [proizvodId], references: [id])
 }
+
 
