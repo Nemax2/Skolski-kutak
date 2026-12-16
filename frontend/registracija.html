@@ -26,24 +26,63 @@
             <h2>Registracija</h2>
             <p>Kreirajte svoj korisnički nalog.</p>
 
-            <form>
-                <label for="ime">Ime:</label>
-                <input type="text" id="ime" name="ime" placeholder="Unesite ime" required>
+          
+<form id="formaRegistracije">
 
-                <label for="prezime">Prezime:</label>
-                <input type="text" id="prezime" name="prezime" placeholder="Unesite prezime" required>
+    <label for="ime">Ime:</label>
 
-                <label for="email">E-mail adresa:</label>
-                <input type="email" id="email" name="email" placeholder="Unesite e-mail adresu" required>
+    <input
+        type="text"
+        id="ime"
+        name="ime"
+        placeholder="Unesite ime"
+        required
+    >
 
-                <label for="lozinka">Lozinka:</label>
-                <input type="password" id="lozinka" name="lozinka" placeholder="Unesite lozinku" required>
+    <label for="prezime">Prezime:</label>
 
-                <label for="potvrda">Potvrdite lozinku:</label>
-                <input type="password" id="potvrda" name="potvrda" placeholder="Ponovite lozinku" required>
+    <input
+        type="text"
+        id="prezime"
+        name="prezime"
+        placeholder="Unesite prezime"
+        required
+    >
 
-                <button type="submit">Registruj se</button>
-            </form>
+    <label for="email">E-mail adresa:</label>
+
+    <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Unesite e-mail adresu"
+        required
+    >
+
+    <label for="lozinka">Lozinka:</label>
+
+    <input
+        type="password"
+        id="lozinka"
+        name="lozinka"
+        placeholder="Unesite lozinku"
+        required
+    >
+
+    <label for="potvrda">Potvrdite lozinku:</label>
+
+    <input
+        type="password"
+        id="potvrda"
+        name="potvrda"
+        placeholder="Ponovite lozinku"
+        required
+    >
+
+    <button type="submit">Registruj se</button>
+
+</form>
+
 
             <p class="registracija-link">
                 Već imate nalog?
@@ -52,5 +91,8 @@
         </div>
     </main>
 
+
+<script src="api.js"></script>
+<script src="autentifikacijaFrontend.js"></script>
 </body>
 </html>

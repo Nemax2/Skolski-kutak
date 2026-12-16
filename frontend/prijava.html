@@ -26,15 +26,33 @@
             <h2>Prijava na nalog</h2>
             <p>Unesite svoje podatke za prijavu.</p>
 
-            <form>
-                <label for="email">E-mail adresa:</label>
-                <input type="email" id="email" name="email" placeholder="Unesite e-mail adresu" required>
+            
+<form id="formaPrijave">
 
-                <label for="lozinka">Lozinka:</label>
-                <input type="password" id="lozinka" name="lozinka" placeholder="Unesite lozinku" required>
+    <label for="email">E-mail adresa:</label>
 
-                <button type="submit">Prijavi se</button>
-            </form>
+    <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Unesite e-mail adresu"
+        required
+    >
+
+    <label for="lozinka">Lozinka:</label>
+
+    <input
+        type="password"
+        id="lozinka"
+        name="lozinka"
+        placeholder="Unesite lozinku"
+        required
+    >
+
+    <button type="submit">Prijavi se</button>
+
+</form>
+
 
             <p class="registracija-link">
                 Nemate nalog?
@@ -43,5 +61,7 @@
         </div>
     </main>
 
+<script src="api.js"></script>
+<script src="autentifikacijaFrontend.js"></script>
 </body>
 </html>
