@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", async function () {
 
             listaProizvoda.innerHTML = "";
 
-            proizvodi.forEach(proizvod => {
+          proizvodi.forEach((proizvod, indeks) => {
                 const kartica = document.createElement("div");
                 kartica.className = "proizvod";
 
@@ -35,13 +35,15 @@ document.addEventListener("DOMContentLoaded", async function () {
                 const stanje = document.createElement("p");
                 stanje.textContent = "Na stanju: " + proizvod.stanje;
 
-                const labela = document.createElement("label");
-                labela.textContent = "Količina:";
+              const labela = document.createElement("label");
+labela.textContent = "Količina:";
+labela.htmlFor = `kolicina${indeks + 1}`;
 
-                const kolicina = document.createElement("input");
-                kolicina.type = "number";
-                kolicina.min = "1";
-                kolicina.value = "1";
+const kolicina = document.createElement("input");
+kolicina.type = "number";
+kolicina.id = `kolicina${indeks + 1}`;
+kolicina.min = "1";
+kolicina.value = "1";
 
                 const dodaj = document.createElement("button");
                 dodaj.textContent = "Dodaj u korpu";
